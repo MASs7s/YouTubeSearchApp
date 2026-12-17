@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">YouTube Search</string>
+    <string name="search_hint">Search YouTube videos…</string>
+    <string name="search_button">Search</string>
+    <string name="msg_idle">Type a keyword above and tap Search to find videos.</string>
+    <string name="error_empty_query">Please enter a search term</string>
+    <string name="error_no_api_key">API key is missing. Add YOUTUBE_API_KEY to local.properties and rebuild.</string>
+    <string name="error_invalid_api_key">The API key is invalid. Please check your YouTube API key.</string>
+    <string name="error_quota">The daily API quota has been exceeded. Try again later.</string>
+    <string name="error_forbidden">Access denied (403). Make sure YouTube Data API v3 is enabled for this key.</string>
+    <string name="error_network">Network error. Please check your internet connection and try again.</string>
+    <string name="error_unexpected">Something went wrong: %1$s</string>
+    <string name="error_http">Server error (%1$d): %2$s</string>
+    <string name="msg_no_results">No results found for \"%1$s\".</string>
+    <string name="error_open_video">Could not open the video.</string>
+
+    <string-array name="sort_options">
+        <item>Sort: Relevance</item>
+        <item>Sort: Upload date</item>
+        <item>Sort: View count</item>
+        <item>Sort: Rating</item>
+    </string-array>
+    <string-array name="duration_options">
+        <item>Duration: Any</item>
+        <item>Duration: Short (&lt; 4 min)</item>
+        <item>Duration: Medium (4–20 min)</item>
+        <item>Duration: Long (&gt; 20 min)</item>
+    </string-array>
+</resources>
